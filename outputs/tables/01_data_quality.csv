@@ -1,0 +1,13 @@
+Check,Result
+National rows in file,839
+Rows used (2010 onward),839
+Missing target values,0
+Missing YEAR/WEEK keys,0
+Duplicate YEAR-WEEK keys,0
+Non-contiguous week transitions,0
+Years with an epidemiological Week 53,"2014, 2020, 2025"
+Entirely empty age columns (not used),AGE 25-64
+Minimum ILI (%),0.530
+Maximum ILI (%),8.299
+Mean ILI (%),2.173
+SD ILI (%),1.449

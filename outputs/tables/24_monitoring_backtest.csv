@@ -1,0 +1,4 @@
+Model,Origins with 8-week MASE > 1,Share of origins,Origins with 8-week MASE > 2,Longest run of consecutive origins with MASE > 1,Median origin MASE,Worst origin MASE,Origins with >= 3 of 8 targets outside the 80% interval
+Fourier_ARIMA,6,0.23076923076923078,2,2,0.3915217200428396,2.6045310609041663,6
+LightGBM,6,0.23076923076923078,3,2,0.38225393692671217,2.543146788813471,15
+SeasonalNaive,8,0.3076923076923077,6,3,0.5321969719039217,4.632646147052699,8
